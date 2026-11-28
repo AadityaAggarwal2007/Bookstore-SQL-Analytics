@@ -10,7 +10,7 @@ A structured SQL analytics project that models a bookstore sales system and answ
 
 This project simulates a bookstore’s sales database and performs **end-to-end SQL analysis** on books, customers, and orders.
 
-The goal is to move from **basic querying** to **advanced analytical insights**, focusing on questions a business would actually care about — revenue growth, top products, and high-value customers.
+The goal is to move from **basic querying** to **advanced analytical insights**, focusing on questions a business would actually care about - revenue growth, top products, and high-value customers.
 
 ---
 
